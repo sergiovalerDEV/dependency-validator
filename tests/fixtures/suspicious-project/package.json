@@ -1,0 +1,13 @@
+{
+  "name": "suspicious-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18.0",
+    "my-private-lib": "git+https://github.com/user/my-private-lib.git",
+    "local-utils": "file:../local-utils",
+    "internal-pkg": "https://internal-registry.example.com/internal-pkg/-/internal-pkg-1.0.0.tgz"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

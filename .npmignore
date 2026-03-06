@@ -1,0 +1,12 @@
+src/
+tests/
+.github/
+.claude/
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.mjs
+.prettierrc
+.gitignore
+coverage/
+*.tgz
